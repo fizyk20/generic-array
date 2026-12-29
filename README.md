@@ -133,6 +133,7 @@ features = [
     "arbitrary",        # Enables `arbitrary` crate support for fuzzing
     "bytemuck",         # Enables `bytemuck` crate support
     "bitvec",           # Enables `bitvec` crate support to use GenericArray as a storage backend for bit arrays
+    "as_slice",         # Enables `as-slice` crate trait impls
     "compat-0_14",      # Enables interoperability with `generic-array` 0.14
     "hybrid-array-0_4", # Enables interoperability with `hybrid-array` 0.4
     "rkyv-0_8",             # Zero copy Serialize/Deserialize implementation using `rkyv` 0.8 crate

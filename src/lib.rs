@@ -139,7 +139,10 @@
 //!     "bitvec",           # Enables `bitvec` crate support to use GenericArray as a storage backend for bit arrays
 //!     "as_slice",         # Enables `as-slice` crate trait impls
 //!     "compat-0_14",      # Enables interoperability with `generic-array` 0.14
-//!     "hybrid-array-0_4"  # Enables interoperability with `hybrid-array` 0.4
+//!     "hybrid-array-0_4", # Enables interoperability with `hybrid-array` 0.4
+//!     "rkyv-0_8",         # Enables Archive/Serialize/Deserialize implementations for rkyv 0.8
+//!     "bytecheck-0_8",    # Enables CheckBytes implementations for bytecheck 0.8
+//!     "rkyv-0_8-full"     # Enables both rkyv-0_8 and bytecheck-0_8
 //! ]
 //! ```
 
