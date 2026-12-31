@@ -227,8 +227,8 @@ pub use self::iter::GenericArrayIter;
 ///
 /// # Safety
 ///
-/// This trait is effectively sealed due to only being allowed on [`Unsigned`] types,
-/// and therefore cannot be implemented in user code.
+/// This trait is effectively sealed through the private `Sealed` bound on
+/// [`ArrayType`](ArrayLength::ArrayType), and therefore cannot be implemented in user code.
 ///
 /// Furthermore, this is limited to lengths less than or equal to `usize::MAX`.
 /// ```compile_fail
@@ -1197,7 +1197,8 @@ impl<T, N: ArrayLength> GenericArray<T, N> {
     ///
     /// # Safety
     ///
-    /// It is up to the caller to guarantee that all elements of the array are in an initialized state.
+    /// It is up to the caller to guarantee that all elements of the array are initialized
+    /// and hold valid values of type `T`.
     ///
     /// # Example
     ///
